@@ -1,9 +1,12 @@
 # Caio Hernandes
 
-**Dados e Desenvolvimento Fullstack**
+**Software Development & Data Engineering**
 
-Me chamo Caio Hernandes, tenho 22 anos e sou um desenvolvedor de software apaixonado por tecnologia. Curso ADS na Fatec São Paulo e gosto muito de criar coisas e soluções, transformar ideias que só existem na minha cabeça em algo palpável e útil
+Estudante de ADS na Fatec São Paulo, com experiência profissional em desenvolvimento de software e análise de dados.
 
+Meu interesse está na interseção entre software e dados: desenvolvimento de APIs, integração de sistemas, automação de processos e construção de pipelines de dados.
+
+Atualmente, aprofundo meus conhecimentos em arquitetura de software, modelagem de domínio e engenharia de dados.
 
 ### Linguagens e Tecnologias
 
