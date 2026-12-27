@@ -6,7 +6,7 @@ Estudante de ADS na Fatec São Paulo, com experiência profissional em desenvolv
 
 Atuo na interseção entre software e dados: desenvolvimento de APIs, integração de sistemas, automação de processos e construção de pipelines de dados.
 
-Atualmente, aprofundo meus conhecimentos em arquitetura de software, modelagem de domínio e engenharia de dados.
+Atualmente, aprofundo meus conhecimentos em arquitetura de software e engenharia de dados.
 
 ### Desenvolvimento
 
